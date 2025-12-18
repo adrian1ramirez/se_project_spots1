@@ -1,6 +1,6 @@
 # Spots
 
-An image sharing site for the lonely
+An image sharing site for happy people
 
 ## Description
 
